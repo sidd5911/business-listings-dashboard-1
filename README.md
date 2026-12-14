@@ -76,7 +76,7 @@ cd frontend
 npm install
 npm run dev
 ```
-Dashboard: http://localhost:5173
+Dashboard: (http://localhost:5173/)
 
 ### 4. Load data (only if you skipped the dump)
 With the API running, in `backend` with the venv active:
